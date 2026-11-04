@@ -1,3 +1,6 @@
+Der AZH wurde bereits verarbeitet. Er wird jedoch erst bei der nächsten Verarbeitung in die Endrückmeldung und in Ingrada übernommen.
+
+
 Vielen Dank für Ihre ausführliche Rückmeldung und Ihre Mühe.  
 Ich werde es entsprechend berücksichtigen.
 
