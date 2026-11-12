@@ -1,3 +1,17 @@
+Sehr geehrtes Support-Team,
+
+wir haben eine Frage zum Excel-Export aus WebGIS.
+
+Wenn wir Daten aus WebGIS nach Excel exportieren, besteht die Möglichkeit, bereits in WebGIS festzulegen, nach welchen Kriterien die Daten sortiert werden sollen?
+
+Vielen Dank im Voraus für Ihre Unterstützung.
+
+Mit freundlichen Grüßen
+
+
+
+
+
 Der AZH wurde bereits verarbeitet. Er wird jedoch erst bei der nächsten Verarbeitung in die Endrückmeldung und in Ingrada übernommen.
 
 
