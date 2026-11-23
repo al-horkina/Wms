@@ -1,3 +1,21 @@
+Sehr geehrter Herr X,
+
+vielen Dank für Ihre Anfrage.
+
+Wir haben die WMS-Links in das WebGIS eingebunden.
+
+- Layer U finden Sie hier: ...
+- Karte U und weitere Karten finden Sie hier: ...
+- Karte Z finden Sie hier: ...
+
+Außerdem hätte ich noch eine Frage: Für wen soll die Karte Z zugänglich sein?
+
+Sollten Änderungen oder Anpassungen erforderlich sein, können Sie sich gerne jederzeit an mich wenden.
+
+Mit freundlichen Grüßen
+
+
+
 Sehr geehrtes Support-Team,
 
 wir haben eine Frage zum Excel-Export aus WebGIS.
