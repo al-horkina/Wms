@@ -1,3 +1,23 @@
+Sehr geehrte Frau H.,
+
+aktuell arbeiten wir an der Umsetzung des Portals Flörsbachtal in WebGIS.
+
+Für die Einrichtung der Benutzerzugänge benötigen wir eine Übersicht der Personen, die Zugriff auf das Portal erhalten sollen.
+
+Könnten Sie uns bitte folgende Informationen zu den jeweiligen Personen zukommen lassen?
+
+- Vorname und Nachname
+- Abteilung
+- E-Mail-Adresse
+- Telefonnummer
+
+Vielen Dank im Voraus für Ihre Unterstützung.
+
+Mit freundlichen Grüßen
+
+
+
+
 Sehr geehrtes Support-Team,
 
 wir haben eine Frage bezüglich der Einrichtung des Portals Flörsbachtal in WebGIS.
