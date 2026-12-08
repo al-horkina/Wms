@@ -1,4 +1,13 @@
 Тема
+TeamViewer-Termin am 9. Dezember
+Sehr geehrter Herr H.,
+der Termin am 9. Dezember um 9:30 Uhr passt mir gut.
+Die Angaben für die textlichen Anpassungen des Reports habe ich dieser E-Mail als Anhang beigefügt.
+Vielen Dank und bis Mittwoch!
+Mit freundlichen Grüßen
+
+
+Тема
 Vorlage für ALKIS Reporting – Portal Flörsbachtal
 Sehr geehrter Herr H.,
 vielen Dank für das freundliche Telefonat.
