@@ -1,3 +1,13 @@
+Тема
+Vorlage für ALKIS Reporting – Portal Flörsbachtal
+Sehr geehrter Herr H.,
+vielen Dank für das freundliche Telefonat.
+Wie besprochen, sende ich Ihnen im Anhang die Vorlage für das ALKIS-Reporting sowie das Logo der Gemeinde Flörsbachtal.
+Vielen Dank für Ihre Unterstützung!
+Mit freundlichen Grüßen
+
+
+
 Sehr geehrte Frau H.,
 
 vielen Dank für die Rückmeldung und die zugesandte Liste.
