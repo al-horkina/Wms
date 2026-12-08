@@ -1,5 +1,20 @@
 Sehr geehrte Frau H.,
 
+vielen Dank für die Rückmeldung und die zugesandte Liste.
+
+Für das Portal stehen insgesamt 30 Benutzerlizenzen zur Verfügung.
+
+Weitere Personen können jederzeit nachträglich hinzugefügt werden. Dafür benötigen wir lediglich den Vor- und Nachnamen, die E-Mail-Adresse, die Telefonnummer sowie die Abteilung der jeweiligen Person.
+
+Die Zugangsdaten werden den Benutzern per Post zugeschickt.
+
+Mit freundlichen Grüßen
+
+
+
+
+Sehr geehrte Frau H.,
+
 aktuell arbeiten wir an der Umsetzung des Portals Flörsbachtal in WebGIS.
 
 Für die Einrichtung der Benutzerzugänge benötigen wir eine Übersicht der Personen, die Zugriff auf das Portal erhalten sollen.
