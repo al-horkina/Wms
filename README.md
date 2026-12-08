@@ -1,3 +1,20 @@
+Sehr geehrtes Support-Team,
+
+wir haben eine Frage bezüglich der Einrichtung des Portals Flörsbachtal in WebGIS.
+
+Wir haben das Portal im Management hinzugefügt, die Datenbank angebunden, die Daten veröffentlicht und das Design des Portals angepasst.
+
+Nun möchten wir zusätzlich ALKIS Report einbinden.
+
+Könnten Sie diese Einbindung für uns übernehmen oder uns eine Anleitung bzw. Informationen zur Verfügung stellen, wie wir ALKIS Report selbstständig integrieren können?
+
+Vielen Dank im Voraus für Ihre Unterstützung.
+
+Mit freundlichen Grüßen
+
+
+
+
 Sehr geehrter Herr X,
 
 vielen Dank für Ihre Anfrage.
